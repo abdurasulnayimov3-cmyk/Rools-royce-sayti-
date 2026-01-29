@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.637), rgba(0, 0, 0, 0.642)), url(./rolse.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+}
+.navbar{
+    width: 95%;
+    display: flex;
+    position: relative;
+    padding: 16px 0px;
+    margin: auto;
+    justify-content: space-between;
+}
+.oq{
+    width: 200px;
+    cursor: pointer;
+}
+li{
+    list-style: none;
+    display: inline-block;
+    margin: 0px 25px;
+    position: relative;
+}
+li a{
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+.contant{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color:#fff;
+}
+.contant h1{
+    font-size: 60px;
+    font-weight: 100;
+    margin: 20px;
+    
+}
+.contant p{
+font-size: 32px;
+font-weight: 100;
+}
+#btnlar{
+    width: 200px;
+    padding: 16px 0px ;
+margin: 20px 10px;
+font-weight: bold;
+font-size: 20px;
+border-radius: 30px;
+background-color: transparent;
+color: #fff;
+border: 1px solid #fff ;
+cursor: pointer;
+transition: all 0.7s;
+}
+#btnlar:hover{
+    border-color: red;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    transform: scale(1.1);
+    transition: all 0.7s;
+
+}
+
+
+
+
+.card-section {
+  width: 100%; 
+  height: 100vh; 
+  background-image: linear-gradient(
+    rgba(0, 0, 0, 0.582), 
+    rgba(0, 0, 0, 0.322)
+  ), 
+  url(https://i.ytimg.com/vi/zibTRdY-YhQ/maxresdefault.jpg); 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center; 
+}
+
+
+.card{
+    width: 450px;
+    height: 600px; 
+    
+    background-image: linear-gradient(rgba(0,0,0, 0.582),rgba(0,0,0, 0.322)),url(https://i.ytimg.com/vi/zibTRdY-YhQ/maxresdefault.jpg);
+    background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+transition: all 9s;
+
+}
+
+
+.card-text{
+width: 100%;
+height: 70%;
+
+display: flex;
+align-items: center;
+
+}
+.card h1{
+    text-align: center;
+    color: transparent
+   ;font-size: 35px;
+   position: relative;
+   transition: all .9s;
+   top: 17px;
+}
+
+.card-text p{
+    padding: 10px 24px;
+  text-align: center;
+    line-height: 2;
+    font-size: 25px;
+    color: transparent;
+    transition: all .9s;
+}
+.card-button{
+width: 100%;
+height: 30%;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 20px;
+
+}
+.card-button button{
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border-radius: 25px;
+    transition: all .5s;
+    color: green;
+}
+.card:hover{
+        background-image: linear-gradient(rgba(0,0,0, 0.582),rgba(0,0,0, 0.322)),url(https://i.pinimg.com/originals/c0/5f/84/c05f8430c304bc8f26c8cbde493a64c2.jpg?nii=t);
+    background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+transform: scale(1.02);
+transition: all 9s;
+}
+.card:hover .card-text p{
+color: #fff;
+transition: all.9s;
+}
+
+
+.card :hover h1{
+color: #fff ;
+transition: all .9s;
+
+}
+
+.card :hover .card-button button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all .5s;
+}
+.card-containe{
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 25px;
+flex-wrap: wrap;
+}
+
+
+
+
+
+
+
+
+
+
